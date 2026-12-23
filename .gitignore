@@ -1,8 +1,43 @@
-﻿*.env
-!.env.example
-.ast_cache/
+# Byte-compiled / optimized / DLL files
 __pycache__/
 *.pyc
+*.pyo
+
+# Virtual environments
 .venv/
 venv/
+.venv-*/
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+
+# Environments
+.env
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.code-workspace
+
+# Project caches
+.ast_cache/
 bench_project/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# Test outputs (generated)
+tests/**/*_our.json
+tests/**/*_bandit.json
+tests/**/*_semgrep.json
