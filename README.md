@@ -45,7 +45,7 @@ graph LR
         direction TB
         
         subgraph "Visitor Pattern"
-            Visitor["DataFlowAnalyzer\n(nast.NodeVisitor)"]:::myCode
+            Visitor["DataFlowAnalyzer\n(ast.NodeVisitor)"]:::myCode
         end
         
         subgraph "Логика безопасности"
@@ -180,8 +180,8 @@ graph TD
 
 ```mermaid
 graph LR
-    S["Source: request.args.get('id')<br/>L33"] --> V["Tainted: query<br/>L33"]
-    V --> K["Sink: cursor.execute<br/>L40"]
+    S["Source: request.args.get('id')\nL33"] --> V["Tainted: query\nL33"]
+    V --> K["Sink: cursor.execute\nL40"]
     style S fill:#e3f2fd,stroke:#1565c0
     style V fill:#fff9c4,stroke:#fbc02d
     style K fill:#ffebee,stroke:#c62828
@@ -315,19 +315,19 @@ graph LR
 ```mermaid
 graph TB
     subgraph CRITICAL["Critical"]
-        C1["1. Hardcoded Secrets<br/>CWE-798"]
-        C2["2. SQL Injection<br/>CWE-89"]
-        C3["3. Command Injection<br/>CWE-78"]
-        C4["4. Code Injection (eval)<br/>CWE-94"]
-        C5["5. Insecure Deserialization (pickle)<br/>CWE-502"]
-        C6["6. YAML Deserialization<br/>CWE-502"]
-        C7["7. XSS (reflected)<br/>CWE-79"]
-        C8["8. SSRF<br/>CWE-918"]
-        C9["9. Path Traversal<br/>CWE-22"]
+        C1["1. Hardcoded Secrets\nCWE-798"]
+        C2["2. SQL Injection\nCWE-89"]
+        C3["3. Command Injection\nCWE-78"]
+        C4["4. Code Injection (eval)\nCWE-94"]
+        C5["5. Insecure Deserialization (pickle)\nCWE-502"]
+        C6["6. YAML Deserialization\nCWE-502"]
+        C7["7. XSS (reflected)\nCWE-79"]
+        C8["8. SSRF\nCWE-918"]
+        C9["9. Path Traversal\nCWE-22"]
     end
     
     subgraph MEDIUM["Medium"]
-        M1["10. Weak Crypto / Random<br/>MD5, random.randint — CWE-327"]
+        M1["10. Weak Crypto / Random\nMD5, random.randint — CWE-327"]
     end
     
     style CRITICAL fill:#ffebee,stroke:#c62828
