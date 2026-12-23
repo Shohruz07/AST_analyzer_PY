@@ -8,20 +8,20 @@ graph LR
         direction TB
         Code["📄 Исходный код"]:::data
         Parser["ast.parse()"]:::lib
-        Tree["AST Tree<br/>(Иерархия объектов Node)"]:::data
+        Tree["AST Tree\n(Иерархия объектов Node)"]:::data
     end
 
     subgraph "🟢 Наш РАЗРАБОТКА: Анализатор безопасности"
         direction TB
         
         subgraph "Архитектура обхода (Visitor Pattern)"
-            Visitor["Class DataFlowAnalyzer<br/>(наследник ast.NodeVisitor)"]:::myCode
+            Visitor["Class DataFlowAnalyzer\n(наследник ast.NodeVisitor)"]:::myCode
         end
         
         subgraph "Логика безопасности (Наши алгоритмы)"
-            Rules["База знаний:<br/>- SOURCES (источники)<br/>- SINKS (опасные функции)<br/>- SANITIZERS (очистка)"]:::myCode
-            Engine["Taint Propagation Engine<br/>(Распространение меток)"]:::myCode
-            StateMgr["Class State Memory<br/>(Межпроцедурный трекинг)"]:::myCode
+            Rules["База знаний:\n- SOURCES (источники)\n- SINKS (опасные функции)\n- SANITIZERS (очистка)"]:::myCode
+            Engine["Taint Propagation Engine\n(Распространение меток)"]:::myCode
+            StateMgr["Class State Memory\n(Межпроцедурный трекинг)"]:::myCode
         end
     end
 
